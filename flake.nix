@@ -154,7 +154,7 @@
         mkLinuxShells = pkgs: {
           # Default shell with the full interactive setup for human use
           default = pkgs.mkShell {
-            buildInputs = commonPackages ++ (with pkgs; pkgs.lib.optionals (builtins.pathExists "/usr/bin/nvidia-smi") cudaPackages);
+            buildInputs = commonPackages;
             shellHook = ''
               ${baseEnvSetup pkgs}
               
@@ -172,7 +172,7 @@
           
           # Quiet shell for AI assistants, automation and scripting
           quiet = pkgs.mkShell {
-            buildInputs = commonPackages ++ (with pkgs; pkgs.lib.optionals (builtins.pathExists "/usr/bin/nvidia-smi") cudaPackages);
+            buildInputs = commonPackages;
             shellHook = ''
               ${baseEnvSetup pkgs}
               # Minimal confirmation message
@@ -211,9 +211,6 @@
       in {
         # Multiple devShells for different use cases
         devShells = shells;
-        
-        # The default devShell (when just running 'nix develop')
-        devShell = shells.default;
       });
 }
 

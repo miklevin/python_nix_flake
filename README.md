@@ -1,6 +1,9 @@
 # Python Nix Flake with UV Venv
 
-> **2026 Architecture Note:** This repository preserves the standalone **`uv`-accelerated** (`python313` + `.#default` / `.#quiet` dual-shell) reference extraction of the **Nix Flake** Python environment. For the minimal **pure `pip` + `virtualenv`** Magic Cookie bootstrapper, see **[pipulate/levinix](https://github.com/pipulate/levinix)**. For the full production **Software Von Neumann Probe** (with multi-door white-labeling, FastHTML/HTMX local server, and the Prompt Fu context compiler), see **[pipulate/pipulate](https://github.com/pipulate/pipulate)** (`pipulate.com` / `levinix.org` / `sunpug.io`).
+> **2026 Architecture Note (The 3-Repo Trilogy):**
+> - **[miklevin/python_nix_flake](https://github.com/miklevin/python_nix_flake)** *(this repo)*: **The Docker-Killer Data Science & AI Agent Starter** — `git clone` workflow powered by Rust **`uv`** (`python313`), instant `start`/`stop` JupyterLab `tmux` helpers, and `.#default` / `.#quiet` dual shells for humans and AI coding agents.
+> - **[pipulate/levinix](https://github.com/pipulate/levinix)**: **The Electron-Killer WORA App Packager** — zero-git **Magic Cookie** (`curl | bash`) bootstrap + **The Triple-Quote Compromise** (immutable Nix C-library bedrock beneath a standard, writable `pip` + `virtualenv` `.venv`), with `.#default` and `.#quiet` shells and zero Nix learning curve.
+> - **[pipulate/pipulate](https://github.com/pipulate/pipulate)** (`pipulate.com` / `levinix.org` / `npvg.org` / `qamy.ai`): **The Forever Machine (Software Von Neumann Probe)** — the full local-first FastHTML/HTMX workshop, multi-door white-label installer, and Prompt Fu context compiler.
 
 [![Nix Flake](https://img.shields.io/badge/Nix-Flake-blue.svg)](https://nixos.org) [![Python 3.13](https://img.shields.io/badge/Python-3.13-green.svg)](https://www.python.org) [![UV](https://img.shields.io/badge/UV-Enabled-orange.svg)](https://github.com/astral-sh/uv) [![AI Ready](https://img.shields.io/badge/AI-Ready-purple.svg)](https://github.com/miklevin/python_nix_flake)
 
@@ -136,7 +139,7 @@ Feel free to fork, submit issues, or send pull requests! This is a community-dri
 
 ## Credits
 
-Built with insights from exploring AI platforms and modern dev tools, with a little help from Grok 3 by xAI. Read the full [Python Nix Flake Article](http://localhost:4000/futureproof/python-nix-flake-uv/).
+Built with insights from exploring AI platforms and modern dev tools, with a little help from Grok 3 by xAI. Read the full [Python Nix Flake Article](https://mikelev.in/futureproof/python-nix-flake-uv/).
 
 ## License
 
